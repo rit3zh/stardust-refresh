@@ -40,7 +40,7 @@ const HomeContentBase: FC<IHomeContent> = ({
       </HomeSection>
       <HomeSection
         order={1}
-        title="NASA Photos"
+        title="Photos"
         viewAll="/gallery"
         stage={stage}
         lands={getLanding(flying, HOME_LEAD_COUNT)}
