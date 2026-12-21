@@ -4,7 +4,7 @@ An experimental pull to refresh where a satellite drops out of the Dynamic Islan
 
 ---
 
-<!-- demo video -->
+https://github.com/user-attachments/assets/3730da7f-1d5b-431f-b5e2-6b68b6d3b489
 
 ## ⚙️ Installation
 
