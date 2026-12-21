@@ -1,0 +1,5 @@
+const GALLERY_COLUMNS: number = 3;
+const GALLERY_SEAM: number = 2;
+const GALLERY_TILE_SHAPE: number = 1.42;
+
+export { GALLERY_COLUMNS, GALLERY_SEAM, GALLERY_TILE_SHAPE };
