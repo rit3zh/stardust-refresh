@@ -1,0 +1,4 @@
+const LAYOUT_GAP = 10;
+const LAYOUT_MARGIN = 16;
+
+export { LAYOUT_GAP, LAYOUT_MARGIN };
