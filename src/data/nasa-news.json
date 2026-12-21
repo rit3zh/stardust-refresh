@@ -1,0 +1,781 @@
+{
+  "source": "https://www.nasa.gov",
+  "fetched": "2026-12-21",
+  "editions": [
+    {
+      "stories": [
+        "roman-first-images",
+        "perseverance-graffiti",
+        "voyager-light-day",
+        "artemis-short-stack",
+        "dragonfly-titan",
+        "hubble-supernova",
+        "terra-parting-shot",
+        "webb-first-stars"
+      ],
+      "images": [
+        "cosmic-cliffs",
+        "blue-marble",
+        "aldrin-on-the-moon",
+        "jupiter-marble",
+        "northern-coalsack-nebula",
+        "saturn-backlit"
+      ]
+    },
+    {
+      "stories": [
+        "moon-base-architecture",
+        "escapade-earth",
+        "osiris-apex-oceans",
+        "quantum-skies",
+        "loxsat",
+        "curiosity-flaky-layers",
+        "crew-13-relocation",
+        "moon-base-habitat"
+      ],
+      "images": [
+        "pillars-of-creation",
+        "orion-earth-and-moon",
+        "perseverance-ingenuity-selfie",
+        "webb-captures-stellar-jets",
+        "spacewalk-sunrise",
+        "andromeda-galaxy"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "roman-first-images",
+      "kind": "article",
+      "topic": "Universe",
+      "headline": "Roman Opens Its Eyes",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "date": "2026-12-07",
+      "author": "Jessica Taveau",
+      "credit": "NASA",
+      "caption": "The Carina Nebula Complex, one of the first images from the Nancy Grace Roman Space Telescope.",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "body": [
+        "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco.",
+        "“The Roman team built something extraordinary, and these initial images are the first proof of what it can do,” said NASA Administrator Jared Isaacman. “The teams at Goddard and JPL have given NASA an extraordinary new capability to see the universe in a way we never have before, covering enormous stretches of the sky in remarkable detail. What we are seeing today is only the beginning and hardly demonstrates the full potential of this exquisite instrument of discovery. Now we get to put that capability to work and see what Roman finds.”",
+        "Roman launched Aug. 30, beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed. Its first images, the largest of which contains more than 10 billion pixels, show how seeing the bigger picture with Roman offers cosmic context in ways that have never been possible before.",
+        "“Roman’s images remind us that humanity’s greatest journeys begin with a simple desire to understand our universe and our place in it,” said Nicky Fox, associate administrator, Science Mission Directorate, NASA Headquarters in Washington. “It is in our DNA to explore, and Roman is tracing the universe’s history to reveal untold cosmic objects and shine a light on dark matter and dark energy. These extraordinary images are the first chapter in a story of unparalleled scientific discovery that I cannot wait to see unfold in the years and generations to come as we explore the vast cosmos together.”",
+        "This image of the Carina Nebula Complex contains more than a billion pixels at full resolution and shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in our own Milky Way.",
+        "The image covers about 19,000 square light-years, most of which had never been observed in high resolution before. It contains nearly every stage of stellar evolution, from tantrum-throwing toddler stars releasing outbursts of powerful radiation to stars nearing the end of their lives.",
+        "By studying this diversity of stars, researchers learn how the universe creates and distributes elements, builds worlds, and evolves over time."
+      ]
+    },
+    {
+      "id": "voyager-light-day",
+      "kind": "article",
+      "topic": "Voyager 1",
+      "headline": "One Light-Day From Home",
+      "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
+      "date": "2026-11-19",
+      "author": "Jessica Taveau",
+      "credit": "NASA",
+      "caption": "Voyager 1, depicted in this artist’s concept, reached one light-day from Earth on Nov. 18, 2026.",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+      "body": [
+        "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day is the distance light travels in 24 hours, equaling about 16.1 billion miles (25.9 billion kilometers). The spacecraft achieved the milestone at 2:16 a.m. PST (5:16 a.m. EST) Nov. 18.",
+        "Voyager team members at NASA’s Jet Propulsion Laboratory in Southern California, managed by Caltech, heard from the probe 24 hours later, the time it took for the spacecraft’s radio signal traveling at the speed of light to reach Earth, early Thursday.",
+        "“Traveling a light-day is a singular feat for a spacecraft, but Voyager is so much more than a distant traveler. The Voyager mission would be remarkable just for what it contributed to planetary science with the Grand Tour of the outer planets,” said Joe Westlake, director, Heliophysics Division at NASA Headquarters in Washington. “But it went on to become central to NASA’s fleet of heliophysics missions offering insights into the star that we all revolve around, the Sun.”",
+        "Scientists use light to measure the vast distances of space. Light travels at about 186,000 miles (299,000 kilometers) a second in a vacuum. A ray of sunlight passing Earth takes about 1.3 seconds to reach the Moon, about four hours to reach Neptune, and another 20 hours to reach Voyager 1. For comparison, a light-year is 5.88 trillion miles (9.46 trillion kilometers).",
+        "Even though the team has not received science and engineering data from Voyager 1 since Nov. 14, the spacecraft is sending what is called a carrier signal, which typically conveys that data to Earth. Mission engineers used the carrier signal and trajectory calculations to confirm the light-day milestone. They continue to analyze the issue impacting the science and engineering data.",
+        "Humanity’s only probes in interstellar space, Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare planetary alignment. Managed by JPL, they were only the third and fourth spacecraft to visit Jupiter and Saturn, and the first to return high-resolution imagery, transforming our understanding of these worlds and their moons. Voyager 2 went on to study the ethereal ice giants, Neptune and Uranus. Both spacecraft continue to measure changes in the Sun’s magnetic field across vast distances.",
+        "“Voyager 1 crossing the light-day threshold is yet another historic feat on an extraordinary voyage of discovery,” said Dave Gallagher, JPL director. “Above all, this milestone stands as a testament to the exceptional teams who built, programmed, and fly these spacecraft today, and who have overcome countless challenges to keep them connected to Earth across the vastness of space. As NASA pushes toward new frontiers in human and robotic exploration, Voyager and the people behind its success continue to inspire us to reach farther and dream bigger.”"
+      ]
+    },
+    {
+      "id": "webb-first-stars",
+      "kind": "article",
+      "topic": "Webb",
+      "headline": "Some of the First Stars Ever to Form",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "date": "2026-12-18",
+      "author": "Marty McCoy",
+      "credit": "NASA",
+      "caption": "NASA’s James Webb Space Telescope showed that Hebe existed only 440 million years after the big bang, and is in the halo of massive galaxy GN-z11. New research shows that Hebe contains some of the first stars to form in the history of the universe.",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "body": [
+        "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is based on theory and simulations.",
+        "“When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of the papers detailing the new findings and researcher at the Max Planck Institute for Extraterrestrial Physics in Garching, Germany.",
+        "It’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the universe, however — like polite partygoers, these cosmic titans are thought to have left some tasty “snacks” behind for the next guests.",
+        "Now, Webb has provided compelling evidence of an “after party” with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them.",
+        "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Übler, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
+        "“Webb’s observations of Hebe offer the first direct evidence that Population III stars should be massive,” said Stefania Salvadori, a coauthor and associate professor at the University of Florence.",
+        "In fact, their analyses suggest that Hebe’s stars may exceed 100 times the mass of our Sun on average. These massive stars emit incredibly strong ultraviolet light, which would cause a lethal sunburn almost instantly if the Sun were swapped with one of Hebe’s stars."
+      ]
+    },
+    {
+      "id": "perseverance-graffiti",
+      "kind": "article",
+      "topic": "Mars",
+      "headline": "The Martian Graffiti Artist",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "date": "2026-12-18",
+      "author": "Stephen Carney",
+      "credit": "NASA",
+      "caption": "NASA’s Perseverance Mars rover took this selfie on March 11, 2026, the 1,797th Martian day, or sol, of the mission, during the rover’s deepest push west beyond Jezero Crater. Assembled from 61 individual images, the selfie shows Perseverance training its mast on the “Arathusa” rocky outcrop after creating a whitish circular abrasion patch. The crater’s western rim of Jezero Crater is visible in the background. Figure A is a version of the selfie in which the rover appears to be looking at the camera. Here is a GIF combining the main image and Figure A, in which the rover appears to look up and down. The selfie is composed of images taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera on the end of the rover’s robotic arm. The images were stitched together after being sent back to Earth. WATSON is part of an instrument called SHERLOC (Scanning Habitable Environments with Raman & Luminescence for Organics & Chemicals). WATSON was built by Malin Space Science Systems (MSSS) in San Diego and is operated jointly by MSSS and JPL. The rover’s process for taking a selfie is explained in this video. NASA’s Jet Propulsion Laboratory, which is managed for the agency by Caltech in Pasadena, California, built and manages operations of the Perseverance rover.",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "body": [
+        "Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.",
+        "The rocks of the crater interior generally provided nice level surfaces and relatively soft, sedimentary rocks for Perseverance to carve into, resulting in clean, circular abrasion patches.",
+        "But since venturing out into the terrain beyond Jezero, the ancient and exotic rocks here have provided a new canvas for Perseverance – and the results are quite something.",
+        "“Tsipale,” the rover’s latest abrasion, is a prime example. This rock is likely an impact breccia; a rock made of angular fragments produced during a violent impact on early Mars. Trying to abrade this target, with its centimeter-scale fragments jutting out from the surface, yielded one of the most gnarly looking abrasions yet!",
+        "Many of the rocks beyond Jezero have also been subject to billions of years of erosion and wind sculpting, producing particularly uneven surfaces for Perseverance to abrade. In the case of the rock targets “Stigbreen” and “Mauchsberg,” this meant that portions of unabraded rock remained after the abrasion had executed, carving strange patterns into these ancient Martian terrains. The origin of these rocks is still being determined by the team, but they might represent megablocks of deep crustal rocks excavated by an impact long ago.",
+        "And it’s not just the abrading bit that has carved into the Red Planet. Two attempts were required to collect our latest sample, “Singita,” because of how hard this ancient, crystalline lithology was. The first attempt (on a separate target nearby) was unsuccessful, leaving the rock scarred with a bizarre, doughnut-shaped void.",
+        "As Perseverance embarks on its extended mission, exploring more of these ancient rocks, one thing’s for sure: this roving Martian graffiti artist will certainly continue to leave its mark."
+      ]
+    },
+    {
+      "id": "dragonfly-titan",
+      "kind": "article",
+      "topic": "Titan",
+      "headline": "Dragonfly Gears Up for Titan",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "date": "2026-12-18",
+      "author": "Patricia Talbert",
+      "credit": "NASA",
+      "caption": "In a cleanroom at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, Emory Toomey and Seth Harvey install the gamma-ray spectrometer component of the Dragonfly Gamma Ray and Neutron Spectrometer (DraGNS) instrument suite on Nov. 20, 2026.",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "body": [
+        "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November.",
+        "From a mounting point on one of Dragonfly’s landing skids and exposed to Titan’s frigid atmosphere, the DraGNS gamma-ray spectrometer uses gamma rays to characterize the ground beneath the rotorcraft each time it lands on Titan’s surface. The DraGNS neutron spectrometer is mounted in Dragonfly’s comparatively cozy interior, where it will measure neutrons reflected from Titan’s surface. Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.",
+        "“The DraGNS instrument gives us a way to study the composition and layering of Titan’s surface materials,” said Jack Wilson, the DraGNS instrument scientist at APL. “We know Titan has complex organic molecules on its surface, but DraGNS can measure the depth of an underlying near-surface water-ice layer, for example. And DraGNS will tell us whether each site is different from what we’ve seen before.”",
+        "Titan’s chemical and geological processes present a picture that is in many ways like a photo negative of those on Earth. Methane and ethane, which exist as lighter-than-air gases on our planet, exist in liquid form on Titan and behave much like water does here – falling as rain, running in rivers, pooling in lakes and seas, and evaporating to form clouds. Over untold millennia these forces have carved Titan’s cryogenic landscape of water ice and organic sediments into its present geological configuration. Scientists suspect Titan’s processes may have even formed prebiotic chemistry, the precursors for life, and DraGNS could provide the first clues to the available elemental building blocks.",
+        "A collaboration between APL and Lawrence Livermore National Laboratory (LLNL), DraGNS builds on a long line of similar APL-developed sensors, including instruments launched on NASA’s MESSENGER mission to Mercury in 2004, NASA’s Psyche mission to explore a metal-rich asteroid in 2023, and the MEGANE instrument aboard JAXA’s (Japan Aerospace Exploration Agency’s) Martian Moons Exploration (MMX) mission that launched in October.",
+        "“Even in such a distinguished collection of similar instruments, DraGNS stands out,” said APL’s David Lawrence, science lead on DraGNS, noting that its gamma-ray sensor is equipped with custom electronics capable of operating in Titan’s ultra-cold climate, which hovers around minus 290 degrees Fahrenheit (minus 179 degrees Celsius).",
+        "“Most gamma-ray instruments have required a cryocooler to operate, but Titan is cold enough that DraGNS can be chilled simply by convection,” said Morgan Burks, a nuclear physicist at Lawrence Livermore National Laboratory, and leader of DraGNS’s gamma-ray sensor development. “The DraGNS instrument builds upon the use of high-purity germanium detectors, which achieve great resolution at the extremely cold temperatures Dragonfly will encounter on Titan. Relying on passive cooling allowed us to eliminate the need for an electromechanical cryocooler and reduce the size, weight, and power of the instrument.”"
+      ]
+    },
+    {
+      "id": "hubble-supernova",
+      "kind": "article",
+      "topic": "Hubble",
+      "headline": "Hubble Catches an Exploding Star",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "date": "2026-12-16",
+      "author": "Andrea Gianopoulos",
+      "credit": "NASA",
+      "caption": "An image from NASA’s Hubble Space Telescope shows supernova 2023ONO with host galaxy ESO 480-G11. The exploding star is the small blue dot below the galaxy’s bright center.",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "body": [
+        "This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+        "The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant. Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.",
+        "In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe.",
+        "This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color."
+      ]
+    },
+    {
+      "id": "artemis-short-stack",
+      "kind": "article",
+      "topic": "Artemis III",
+      "headline": "Artemis III Stacks Up for a Tanking Test",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "date": "2026-12-09",
+      "author": "Lauren E. Low",
+      "credit": "NASA",
+      "caption": "The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Monday, Oct. 26, 2026, to complete its short stack configuration. The 212-foot rocket stage was lifted from the transfer aisle using a one-of-a-kind lifting beam designed to lift the stage. The Artemis III mission will launch crew in the Orion spacecraft on top of the SLS rocket to test rendezvous and docking capabilities between Orion and commercial spacecraft needed to land astronauts on the Moon.",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "body": [
+        "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April.",
+        "The short stack consists of the core stage and twin solid rocket boosters without an upper stage or Orion spacecraft. NASA is targeting rollout no earlier than Monday, Dec. 28. During rollout, the rocket will travel from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. Media can capture imagery of the rocket during rollout and cover tanking test activities.",
+        "Media will receive a confirmation email, if approved. NASA’s media accreditation policy is available online. For questions about accreditation, or to request special logistical support, email: KSC-Media-Accreditat@mail.nasa.gov. For other questions, please contact NASA’s Kennedy Space Center newsroom at: 321-867-2468.",
+        "During the tanking test, launch teams will demonstrate countdown and tanking procedures by loading the core stage with liquid hydrogen and liquid oxygen propellants. Teams will count down to a planned hold point approximately 30 seconds before launch, drain propellants from the core stage, and then perform additional countdown demonstrations.",
+        "NASA also will evaluate the performance of newly manufactured and installed liquid hydrogen and liquid oxygen quick-disconnect interfaces following lessons learned from previous Artemis missions. The upgraded hardware is designed to improve tanking operations by reducing the risk of hydrogen leaks.",
+        "During Artemis III, the SLS rocket will launch the Orion spacecraft and its crew, comprised of NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano, to low Earth orbit. After Orion systems checkouts, the spacecraft will, for the first time, demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in development by Blue Origin and SpaceX. This is a critical test before these systems are ready for joint missions to the Moon.",
+        "As part of a Golden Age of innovation and exploration, NASA will send Artemis astronauts on increasingly difficult missions at the lunar South Pole to explore more of the Moon than ever before. In addition to providing economic benefits and advancing scientific discovery through its Moon missions, NASA will establish an enduring human presence on the lunar surface and build on the agency’s foundation for the first crewed mission to Mars."
+      ]
+    },
+    {
+      "id": "terra-parting-shot",
+      "kind": "article",
+      "topic": "Earth",
+      "headline": "Terra’s Parting Shot",
+      "title": "Terra’s Parting Shot",
+      "date": "2026-12-17",
+      "author": "NASA Earth Observatory",
+      "credit": "NASA",
+      "caption": "The same view of the Gulf Coast almost 27 years later. The scene is mostly cloud-free except over eastern Louisiana and areas just offshore.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "body": [
+        "When NASA’s Terra satellite captured its first images in February 2000, music came on CDs, the internet came through a phone line, and the International Space Station had yet to host its first crew. Almost 27 years later, the satellite has taken its last look at Earth.",
+        "This image on the left, acquired by Terra’s MODIS (Moderate Resolution Imaging Spectroradiometer) on February 24, 2000, was among the instrument’s first scenes and its first view of the Gulf Coast, shown here from the Texas Coastal Bend to the Mississippi River Delta. The image on the right shows Terra’s final image of the same area, captured by MODIS on November 30, 2026. (Terra stopped collecting science data on December 1, but it did not pass over this part of the planet on that day.)",
+        "Cloud cover hides much of the change to the delta area’s land and water in this image pair. But Terra’s daily observations have filled in the gaps. For instance, MODIS data have helped scientists quantify changes in the delta’s sediment concentration over two decades, revealed flooding along the Gulf Coast after Hurricane Katrina in 2005 and Hurricane Harvey in 2017, and captured the oil slick that lingered near the delta in 2010.",
+        "Elsewhere, Terra’s MODIS has documented some of the planet’s most striking changes, such as the continued shrinking of the Aral Sea in Central Asia and the collapse of the Larsen B Ice Shelf in Antarctica. Combined with observations from the MODIS on NASA’s Aqua satellite, its data have helped scientists map global trends in greening.",
+        "Terra launched on December 18, 1999, as the first flagship satellite of NASA’s Earth Observing System (EOS), a fleet of satellites designed to study the planet as a connected system. Alongside MODIS, Terra carried four other instruments, which together have provided a broader and deeper understanding of our planet. Their contributions are too numerous to list here, but a few examples stand out.",
+        "Terra’s ASTER (Advanced Spaceborne Thermal Emission and Reflection Radiometer) collected stereo imagery that scientists used to produce a global digital elevation model, while CERES (Clouds and the Earth’s Radiant Energy System) data allowed scientists to calculate how much energy Earth absorbs and radiates back to space. MISR (Multi-angle Imaging SpectroRadiometer) viewed the planet from multiple angles, revealing the heights of smoke and volcanic plumes and details about other airborne particles, while MOPITT (Measurements of Pollution in the Troposphere) tracked carbon monoxide from fires and pollution.",
+        "MODIS was the last of the satellite’s instruments to be powered down, and Terra’s remaining fuel will be used to lower the spacecraft’s orbit before it is completely decommissioned. But Terra, designed as a six-year mission, leaves behind a nearly 27-year legacy of data that scientists can continue to access. NASA’s Aqua satellite, another aging member of the EOS flagship fleet, still collects similar MODIS data, though it passes overhead in the afternoon rather than in the morning. The newer VIIRS instruments on the NOAA-20 and NOAA-21 satellites are carrying the record of daily observations forward."
+      ]
+    },
+    {
+      "id": "moon-base-architecture",
+      "kind": "article",
+      "topic": "Moon Base",
+      "headline": "A Roadmap for Staying on the Moon",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "date": "2026-12-17",
+      "author": "Rachel H. Kraft",
+      "credit": "NASA",
+      "caption": "Artist’s concept of humanity’s presence in the lunar South Pole region as a result of Moon Base development. For this envisioned future, the concept illustrates what robotic geology might look like in rough lunar highlands terrain as NASA proceeds beyond the three phases of Moon Base implementation. Samples collected at sites like this would allow scientists to study the South Pole-Aitken basin, the Moon’s largest impact feature, which spans much of the lunar South Pole region and is thought to have formed approximately four billion years ago. This artist’s concept was developed by visualization experts within the Advanced Concepts Lab at NASA’s Langley Research Center.",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "body": [
+        "NASA released key documents Thursday that align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars.",
+        "Geared toward a technical audience, the documents capture progress toward crewed deep space exploration initiatives announced by NASA Administrator Jared Isaacman, including the evolutionary architecture of the Moon Base and Artemis. They refine and replace NASA’s previous Moon to Mars architecture definition documents. Volumes on systems engineering foundations, Artemis, the Moon Base, and Mars detail NASA’s architecture strategy and exploration objectives, including the systems and infrastructure needed for long-term human exploration at the Moon, and look forward to the steps NASA is taking to enable future crewed missions to Mars.",
+        "The new Moon Base volume provides details on NASA’s approach to address the challenges of the lunar environment, establish distributed infrastructure, deliver logistics to the lunar surface, develop a lunar power grid, and more. The volume outlines clear goals for each phase of Moon Base implementation, including success criteria. It also outlines NASA’s operational vision for the Moon Base through a series of examples across key capability areas.",
+        "The volume also reflects NASA’s recent announcement the Italian Space Agency will provide Moon Base with its Multi-Purpose Habitation module (called the “Initial Surface Habitat” in previous documentation).",
+        "NASA has updated its previously published architecture-driven technology gaps and data gaps documents to align with the phased implementation of the Moon Base and captured these updates in supplemental spreadsheets to the human exploration architecture volumes. The agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them.",
+        "The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet. These elements include the Mars Telecommunications Network, Space Reactor-1 Freedom, and Skyfall, which are contributing to critical technology, capability and knowledge gaps.",
+        "In addition to updated documentation, NASA also published two new architecture white papers on science objectives for crewed deep space exploration. The first paper outlines pending changes to NASA Objectives for the Exploration of the Moon and Mars for consideration by the global science community. The second paper identifies utilization long poles: target state of knowledge, technology demonstrations, operations, and architecture capabilities needed to accomplish specific science objectives."
+      ]
+    },
+    {
+      "id": "escapade-earth",
+      "kind": "article",
+      "topic": "ESCAPADE",
+      "headline": "A Gold View of the Blue Planet",
+      "title": "A Gold View of the Blue Planet",
+      "date": "2026-12-18",
+      "author": "NASA Earth Observatory",
+      "credit": "NASA",
+      "caption": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "body": [
+        "In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet, where they will study how space weather affects Mars’ unique hybrid magnetosphere.",
+        "NASA’s ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) mission will improve understanding of how Mars responds to the solar wind and how the planet lost its once-thick atmosphere, which supported liquid water and possibly life.",
+        "After launching in November 2025, the ESCAPADE spacecraft spent about a year in a “loiter” orbit looping around Lagrange point 2. Then in November 2026, they swung back past Earth and performed a trans-Mars injection burn that increased their speeds by 1,000 miles (1,600 kilometers) per hour, from 6.3 to 6.7 miles per second, helping Earth’s gravity to slingshot the twin spacecraft away from Earth and toward Mars. On November 9, 2026, about three hours after making its closest approach to Earth, a VISIONS (Visible and Infrared Observation System) camera on Gold snapped the visible and infrared images of Earth shown above and below.",
+        "VISIONS is a small, dual-camera system developed by Northern Arizona University. Its visible-light camera detects sunlight in red, green, and blue wavelengths. Its infrared camera detects radiation at wavelengths between 8 and 14 micrometers and will allow scientists to map the brightness temperatures of various surface materials and track how planets absorb and release energy.",
+        "The infrared camera detected energy radiating from both the day and night sides of Earth. Ocean and land surfaces show warmer brightness temperatures than the tops of the clouds swirling overhead. In the visible-light image, the terminator—the boundary between night and day—cuts diagonally across Earth, with sunglint and portions of South America visible on the daylit side.",
+        "At the time the images were taken, the spacecraft was about 38,500 miles (62,000 kilometers) from Earth and could see the Western Hemisphere. For comparison, the DSCOVR (Deep Space Climate Observatory) orbits at roughly one million miles from Earth.",
+        "After a 10-month cruise, Blue and Gold will arrive in orbit around Mars. When science operations begin in 2028, the VISIONS cameras may be able to capture images of seasonal changes in the Red Planet’s ice-rich polar caps, green oxygen auroras, and nightglow."
+      ]
+    },
+    {
+      "id": "osiris-apex-oceans",
+      "kind": "article",
+      "topic": "OSIRIS-APEX",
+      "headline": "Earth, Seen as if for the First Time",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "date": "2026-12-16",
+      "author": "Katy Mersmann",
+      "credit": "NASA",
+      "caption": "Earth from about 2,100 miles away, imaged by OSIRIS-APEX as it passed the planet on Sept. 23, 2025.",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "body": [
+        "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. 16, 2026 in Nature.",
+        "“This research was really about looking at Earth as if you had never seen it before, you didn’t know what was there,” said Amy Simon, OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “As the spacecraft approached the planet, Earth only filled a percent of our field of view, so I was surprised we got such a clear signal.” That signal, collected by its visible and infrared spectrometer and confirmed by its cameras, included the glint of sunlight reflected by Earth’s oceans — which would be a key indicator of habitability if detected on an exoplanet.”",
+        "The data was collected starting from about 10 million miles away as OSIRIS-APEX flew toward Earth for a gravity assist to its mission target, the near-Earth asteroid Apophis. With the planet between the Sun and the spacecraft, just a crescent Earth was illuminated. This is the ideal illumination angle to detect ocean glints from a distance, like how waves best mirror the Sun during sunset.",
+        "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory concept, which would be the first space telescope capable of studying the atmospheres of rocky, Earth-like exoplanets, or planets outside our solar system, in the habitable zones of Sun-like stars. The Habitable Worlds Observatory would see exoplanets at many angles, including those similar to the askance view OSIRIS-APEX had of Earth in this experiment. NASA currently is laying the groundwork for such a mission – defining the science goals, identifying the architectures to make that science possible, and advancing the necessary technologies.",
+        "“It’s been particularly exciting to work on Earth as an exoplanet in preparation for actually getting to observe Earth-like targets with the Habitable Worlds Observatory,” said Tyler Robinson, a planetary scientist at the University of Arizona in Tucson, and a co-author on the paper. Robinson calls the notion “Pale Blue Dot science,” a reference to the famous, distant image Voyager 1 took of Earth on Valentine’s Day 1990.",
+        "Similar to the Pale Blue Dot view, Habitable Worlds Observatory observations would be pinpricks of reflected light to analyze, not detailed views of planets’ surfaces. But by analyzing the spectrum of light reflected into OSIRIS-APEX’s instruments by Earth and comparing the results to real-time, high-resolution imagery of the planet from closer up — which is not an option for faraway worlds — scientists can tease out what planetary features that exoplanet pinprick could correspond to, like tiny glimpses of oceans peeking through cloud cover.",
+        "Opportunities to observe Earth as a stand-in for exoplanets are few and far between, because NASA’s Earth science missions are designed to study our planet close-up, in detail, and planetary science spacecraft sent farther into the solar system are designed to study other bodies. The piecemeal observations of Earth from afar typically come during borrowed time on gravity assists."
+      ]
+    },
+    {
+      "id": "quantum-skies",
+      "kind": "article",
+      "topic": "Aeronautics",
+      "headline": "Quantum Communications Take Flight",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "date": "2026-12-18",
+      "author": "Jim Banke",
+      "credit": "NASA",
+      "caption": "In October 2026, researchers use a ground station on the roof of the Aerospace Communications Facility at NASA’s Glenn Research Center in Cleveland as it links to the PC-12 aircraft soaring overhead.",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "body": [
+        "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+        "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration.",
+        "The research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard. Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link. Teams in the air and on the ground monitored the quantum signal, collected data, and adjusted the systems as conditions changed.",
+        "“The test worked beautifully, performing close to expectations and delivering valuable data,” said Dr. John Lekki, lead engineer at NASA Glenn. “We could not have asked for better results on the path toward nationwide quantum networks.”",
+        "NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances. Aircraft could help bridge those gaps, leading to stronger networks. The additional connections in the tests also gave researchers more opportunities to learn how quantum information could travel between aircraft, spacecraft, and ground stations.",
+        "Quantum information can be stored in tiny particles of light called photons, allowing for highly secure connections. This technique uses the unique properties of quantum physics, which explains how matter and energy behave at very small scales. Quantum principles already support familiar technologies, such as lasers, smartphones, and GPS navigation.",
+        "One important property in quantum physics is entanglement, a close connection between particles even when they are far apart. Researchers are exploring how it could enable new kinds of secure networks, powerful computers, and scientific tools."
+      ]
+    },
+    {
+      "id": "loxsat",
+      "kind": "article",
+      "topic": "Technology",
+      "headline": "Keeping Rocket Fuel Cold in Orbit",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "date": "2026-12-18",
+      "author": "Lee Mohon",
+      "credit": "NASA",
+      "caption": "The LOXSAT payload, left, is displayed inside Rocket Lab’s Spacecraft Production Complex on Aug. 12, 2026, in Long Beach, California.",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "body": [
+        "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+        "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the amount that boils off. These advancements are crucial for creating in-space propellant depots that could refuel spacecraft before they travel to the Moon, Mars, and beyond.",
+        "“Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration,” said Sean Kenny, acting manager of NASA’s Cryogenic Fluid Management Portfolio Project at the agency’s Marshall Space Flight Center in Huntsville, Alabama. “What excites us about LOXSAT is that it gives us our first opportunity to observe multiple technologies working together in the environment where propellant depots will operate, rather than in a lab or in a simulation. The data we collect will help define how exploration vehicles refuel and extend their missions for decades to come.”",
+        "The LOXSAT payload is integrated with a Rocket Lab Photon satellite bus spacecraft and will launch aboard the company’s Electron rocket. Launch is scheduled for late December from Rocket Lab’s Launch Complex 1 on New Zealand’s Mahia Peninsula.",
+        "Cryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in the case of liquid oxygen. Eta Space engineers will use LOXSAT to evaluate several methods to reduce boiloff, including a refrigerator-like cryocooler and multiple layers of reflective insulation designed to shield the tank from solar and spacecraft heat.",
+        "The demonstration also will address the difficulty of moving propellant in microgravity, where liquids float and cling to surfaces. It will test three methods for transferring propellant between two internal tanks, using a mechanical pump, pressurizing the tank with helium gas, and heating the tank to increase pressure and drive fluid transfer. A camera inside the tank will capture video and images of how the propellant behaves, which will help Eta Space and NASA validate design and analysis models.",
+        "“Handling super‑cold propellants in space is fundamentally different from doing it on the ground,” said Travis Belcher, NASA project manager for LOXSAT at NASA Marshall. “Without gravity, fluids behave in ways that challenge every part of the system. What’s unique about LOXSAT is that it brings these systems together in a coordinated way so we can see how they interact. Those insights could guide development of the hardware we’ll use for full-scale orbital refueling.”"
+      ]
+    },
+    {
+      "id": "moon-base-habitat",
+      "kind": "article",
+      "topic": "Moon Base",
+      "headline": "Italy Will Build a Home on the Moon",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "date": "2026-12-08",
+      "author": "Gerelle Q. Dodson",
+      "credit": "NASA",
+      "caption": "NASA Administrator Jared Isaacman, left, and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency (ASI), shake hands after signing an agreement for the Multi-Purpose Habitation module, while Artemis III NASA astronauts Randy Bresnik, commander; and Andre Douglas, mission specialist; Italian Ambassador to the United States, Marco Peronacci; Artemis III ESA (European Space Agency) astronaut Luca Parmitano, pilot; and Artemis III NASA astronaut Frank Rubio, mission specialist look on, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "body": [
+        "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module.",
+        "NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day hosted by the Embassy of Italy in Washington. Italian Ambassador to the United States Marco Peronaci, and NASA’s Artemis III crew members, including ESA (European Space Agency) astronaut and Italian Luca Parmitano, also participated in the ceremony.",
+        "“America is returning to the Moon to stay, and that means building the infrastructure necessary for humans to live, work, and explore on another world,” said Isaacman. “Italy brings decades of human spaceflight expertise to this endeavor, and its habitation module will be a foundational element of NASA’s Moon Base. Together with our international partners, we are laying the groundwork for increasingly ambitious missions to the Moon, Mars, and beyond in this new Golden Age of exploration.”",
+        "NASA and ASI share a long-standing partnership in human spaceflight, science, and exploration. The United States and Italy were among the original eight signatories of the Artemis Accords in 2020. Today, 78 nations have joined the Artemis Accords, building a foundation for the safe, responsible, and peaceful exploration of the Moon, Mars, and beyond.",
+        "“With the signing of the agreement for the construction of lunar habitation module, Italy is taking a major step forward in its space cooperation with Washington,” said Peronaci. “NASA’s decision to select Italy to design and build humanity’s first home on the Moon underscores the confidence in our country’s capabilities. The presence here today of Italy’s leading aerospace companies highlights the vast opportunities emerging in this sector. We are proud of these significant achievements and will continue to strengthen space cooperation between Italy and the United States.”",
+        "Through the agreement for the Multi-Purpose Habitation module, ASI will design and develop the habitat, and NASA will integrate, launch, and deliver it to the lunar surface. U.S. and international astronauts can live in the habitat on the lunar surface for up to 30 days. As a result, NASA intends to provide ASI with two astronaut flight opportunities in support of future lunar surface missions, with timing determined through NASA’s established manifesting and crew assignment process.",
+        "“I am deeply proud to sign this agreement,” said Cospito. “On behalf of ASI and Italy, I thank NASA and Administrator Jared Isaacman for their renewed confidence in the capabilities of the Italian space sector. Today, we have marked a new page in the long-standing and strategic partnership between Italy and the United States, and between our two agencies. The Multi-Purpose Habitation module stands as a national crucial asset and will be a cornerstone for a permanent human presence on the Moon, as well as for the major challenges ahead with the Artemis mission.”"
+      ]
+    },
+    {
+      "id": "curiosity-flaky-layers",
+      "kind": "article",
+      "topic": "Mars",
+      "headline": "Flaky Layers, Dark Pebbles",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "date": "2026-12-17",
+      "author": "Stephen Carney",
+      "credit": "NASA",
+      "caption": "NASA’s Mars rover Curiosity acquired this image of its robotic arm in action, investigating one of the light-toned flaky bedrock blocks. Curiosity captured the image using its Right Navigation Camera on Dec. 13, 2026 (Sol 5102, or Martian day 5,102 of the Mars Science Laboratory mission) at 14:23:41 UTC.",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "body": [
+        "This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more than a relay for the rovers. Of special note to Curiosity fans was the neutron spectrometer experiment on Odyssey, which worked on the same principles as Curiosity’s own (later) DAN instrument. Because it could detect the effects of hydrogen several tens of centimeters below the visible surface and thus “see” through dust, the Odyssey neutron instrument provided some of the first evidence for how widespread subsurface hydration and ice are on Mars.",
+        "Curiosity’s mission continues, however! As described by Amelie Roberts in a recent blog post, Curiosity is roving over many distinctive sedimentary layers in its climb up “Valle Grande,” in the above-the-boxworks layered sulfate-bearing units. This week’s drive brought us through a layer that has eroded into prominently laminated, flaky-looking blocks. Surrounding and sometimes sitting on the blocks are a large number of dark-toned pebbles. We’ve been seeing these for a while and are still investigating their origins. Sometimes small dark-toned bits seem to be weathering out of the bedrock blocks, but some of the pebbles may have come from elsewhere – sometimes maybe from one of the sedimentary layers above the rover’s current position, but sometimes possibly from much further afield.",
+        "I was on planning earlier this week as Geology Science Theme Lead when we were able to plan dust removal (with DRT, the Dust Removal Tool) and contact science on the flaky bedrock (“Western Wood Lily”) and additional bedrock measurements without DRT (APXS/MAHLI on “Nithi River”; LIBS on “Baker Creek”). A dark-toned pebble was also investigated with MAHLI and LIBS (“Juniper Beach”). Mastcam imaged some blocks that appeared to have gray bits weathering out of the lighter-toned bedrock (“Moab Lake”) and a block with dark-toned pebbles instead perched on top (“Cariboo Plateau”) as well as the laminations, potential cross-bedding, and other sedimentary structures within the flaky bedrock unit. Longer-range imaging included ChemCam long-distance mosaics of the base of the Cordillera butte and Mastcam imaging of the geologic contacts between the upcoming layers.",
+        "The second workspace of the week gave us a couple of dark-toned pebbles in LIBS range: “Kwakiutl” and “Kwadacha.” We also planned observations of the light-toned flaky bedrock on “Nimbus Mountain” (DRT+APXS+MAHLI) and “Oyster River” (LIBS). Mastcam imaging will observe the layering in the nearby bedrock blocks and sand that has been flowing around the blocks. In addition, longer-distance imaging will take advantage of a new viewing angle on the field of larger, dune-like sand ripples (“Sullivan Field”).",
+        "Throughout the week we also continued our observations of the modern Martian environment. Since we are still in twilight cloud season, we planned several twilight movies intended to characterize the high-altitude clouds (if any). We also monitored the atmospheric opacity via imaging and made regular temperature, pressure, humidity, and neutron measurements with the REMS and DAN instruments."
+      ]
+    },
+    {
+      "id": "crew-13-relocation",
+      "kind": "article",
+      "topic": "Space Station",
+      "headline": "Crew-13 Gets Ready to Move Its Dragon",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "date": "2026-12-15",
+      "author": "Lauren E. Low",
+      "credit": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "body": [
+        "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+        "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations.",
+        "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov will relocate their SpaceX Dragon spacecraft from the forward port to the space-facing port of the orbiting laboratory’s Harmony module. The spacecraft is scheduled to undock at 6:20 a.m. and redock at approximately 7 a.m. Flight controllers at NASA’s Johnson Space Center in Houston and SpaceX’s facility in Hawthorne, California, will monitor the operation. This will be the sixth port relocation of a crewed Dragon spacecraft.",
+        "The opening of Harmony’s forward port supports the launch of NASA’s Boeing Starliner-1 mission to the orbital outpost. Starliner-1 will evaluate the system’s technical performance and validate planned spacecraft redesigns needed to support future crew rotations as early as 2028.",
+        "NASA’s SpaceX Crew-13 mission launched on Oct. 1 from Cape Canaveral Space Force Station in Florida and docked later that day, setting a record for the fastest launch-to-docking by a U.S. spacecraft in space station history.",
+        "Crew-13 is scheduled to return to Earth in spring 2027 following a brief handover with the four crew members of NASA’s SpaceX Crew-14 mission.",
+        "Follow space station updates on the International Space Station blog, on X at @NASASpaceOps and @space_station, and on the International Space Station’s Facebook and Instagram accounts."
+      ]
+    },
+    {
+      "id": "cosmic-cliffs",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "Cosmic Cliffs",
+      "title": "James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula",
+      "date": "2022-07-12",
+      "credit": "NASA, ESA, CSA, STScI",
+      "url": "https://images.nasa.gov/details/carina_nebula",
+      "body": [
+        "What looks much like craggy mountains on a moonlit evening is actually the edge of a nearby, young, star-forming region NGC 3324 in the Carina Nebula, roughly 7,600 light-years away."
+      ]
+    },
+    {
+      "id": "blue-marble",
+      "kind": "image",
+      "topic": "Apollo 17",
+      "headline": "The Blue Marble",
+      "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon",
+      "date": "1972-12-07",
+      "credit": "NASA",
+      "url": "https://images.nasa.gov/details/as17-148-22727",
+      "body": [
+        "This view of Earth was seen by the Apollo 17 crew as they traveled toward the Moon. It extends from the Mediterranean Sea area to the Antarctica south polar ice cap."
+      ]
+    },
+    {
+      "id": "jupiter-marble",
+      "kind": "image",
+      "topic": "Juno",
+      "headline": "Jupiter Marble",
+      "title": "Jupiter Marble",
+      "date": "2019-03-21",
+      "credit": "Enhanced image by Kevin M. Gill (CC BY) based on images provided courtesy of NASA/JPL-Caltech/SwRI/MSSS",
+      "url": "https://images.nasa.gov/details/PIA22946",
+      "body": [
+        "This striking view of Jupiter’s Great Red Spot and turbulent southern hemisphere was captured by NASA’s Juno spacecraft as it performed a close pass of the gas giant planet."
+      ]
+    },
+    {
+      "id": "aldrin-on-the-moon",
+      "kind": "image",
+      "topic": "Apollo 11",
+      "headline": "Aldrin on the Moon",
+      "title": "Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module",
+      "date": "1969-07-20",
+      "credit": "NASA/Neil A. Armstrong",
+      "url": "https://images.nasa.gov/details/as11-40-5903",
+      "body": [
+        "Astronaut Edwin E. Aldrin Jr. walks on the surface of the Moon near the leg of the Lunar Module “Eagle”. Neil A. Armstrong, commander, took this photograph with a 70mm lunar surface camera."
+      ]
+    },
+    {
+      "id": "saturn-backlit",
+      "kind": "image",
+      "topic": "Cassini",
+      "headline": "The Day the Earth Smiled",
+      "title": "The Day the Earth Smiled",
+      "date": "2013-11-12",
+      "credit": "NASA/JPL-Caltech/SSI",
+      "url": "https://images.nasa.gov/details/PIA17172",
+      "body": [
+        "On July 19, 2013, NASA’s Cassini spacecraft slipped into Saturn’s shadow and turned to image the planet, seven of its moons, its inner rings and, in the background, our home planet, Earth."
+      ]
+    },
+    {
+      "id": "pillars-of-creation",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "Pillars of Creation",
+      "title": "Hubble Goes High Def to Revisit the Iconic ‘Pillars of Creation’",
+      "date": "2017-12-08",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842",
+      "body": [
+        "This NASA Hubble Space Telescope image, taken in near-infrared light, transforms the pillars into eerie, wispy silhouettes, which are seen against a background of myriad stars."
+      ]
+    },
+    {
+      "id": "orion-earth-and-moon",
+      "kind": "image",
+      "topic": "Artemis I",
+      "headline": "Orion, Earth, and Moon",
+      "title": "Artemis I Flight Day 13: Orion, Earth, and Moon",
+      "date": "2022-11-28",
+      "credit": "NASA",
+      "url": "https://images.nasa.gov/details/art001e000672",
+      "body": [
+        "On flight day 13, Orion reached its maximum distance from Earth during the Artemis I mission when it was 268,563 miles away from our home planet."
+      ]
+    },
+    {
+      "id": "perseverance-ingenuity-selfie",
+      "kind": "image",
+      "topic": "Mars",
+      "headline": "Perseverance’s Selfie",
+      "title": "Perseverance’s Selfie with Ingenuity",
+      "date": "2021-04-07",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "url": "https://images.nasa.gov/details/PIA24542",
+      "body": [
+        "NASA’s Perseverance Mars rover took a selfie on April 6, 2021, the 46th Martian day of the mission. It is made up of 62 individual images stitched together."
+      ]
+    },
+    {
+      "id": "spacewalk-sunrise",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "Spacewalk Sunrise",
+      "title": "Expedition 63 spacewalk",
+      "date": "2020-07-21",
+      "credit": "NASA",
+      "url": "https://images.nasa.gov/details/iss063e052528",
+      "body": [
+        "The Sun beams just above the Earth’s horizon as NASA astronaut Chris Cassidy conducts his fourth spacewalk of the year at the International Space Station."
+      ]
+    },
+    {
+      "id": "andromeda-galaxy",
+      "kind": "image",
+      "topic": "Galaxy Evolution Explorer",
+      "headline": "Andromeda Galaxy",
+      "title": "Andromeda Galaxy",
+      "date": "2003-12-10",
+      "credit": "NASA/JPL/California Institute of Technology",
+      "url": "https://images.nasa.gov/details/PIA04921",
+      "body": [
+        "This image from NASA’s Galaxy Evolution Explorer is an observation of the large galaxy in Andromeda, Messier 31, the most massive in the local group of galaxies that includes our Milky Way."
+      ]
+    },
+    {
+      "id": "northern-coalsack-nebula",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "Northern Coalsack Nebula",
+      "title": "Northern Coalsack Nebula",
+      "date": "2026-12-17",
+      "credit": "NASA, ESA/Hubble, and R. Sahai",
+      "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+      "body": [
+        "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope."
+      ]
+    },
+    {
+      "id": "cyclones-spinning-in-opposite-directions",
+      "kind": "image",
+      "topic": "Earth",
+      "headline": "Cyclones in Opposite Directions",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "date": "2026-12-14",
+      "credit": "NASA/Michala Garrison",
+      "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+      "body": [
+        "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026."
+      ]
+    },
+    {
+      "id": "a-colorful-view-from-the-international-space-station",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "A Colorful View From Orbit",
+      "title": "A Colorful View from the International Space Station",
+      "date": "2026-12-09",
+      "credit": "NASA/Luke Delaney",
+      "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+      "body": [
+        "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth."
+      ]
+    },
+    {
+      "id": "approach-above-africa",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "Approach Above Africa",
+      "title": "Approach Above Africa",
+      "date": "2026-12-02",
+      "credit": "NASA",
+      "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+      "body": [
+        "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26."
+      ]
+    },
+    {
+      "id": "hubble-studies-galaxy-similar-to-milky-way",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "A Galaxy Like the Milky Way",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "date": "2026-11-30",
+      "credit": "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+      "body": [
+        "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice’s Hair)."
+      ]
+    },
+    {
+      "id": "eye-of-the-sahara",
+      "kind": "image",
+      "topic": "Earth",
+      "headline": "Eye of the Sahara",
+      "title": "Eye of the Sahara",
+      "date": "2026-11-25",
+      "credit": "NASA/Luke Delaney",
+      "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
+      "body": [
+        "The Richat Structure, also known as the \"Eye of the Sahara,\" pictured from the International Space Station as it orbited above Africa, is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania."
+      ]
+    },
+    {
+      "id": "webb-reveals-new-details-in-supernova-remnant",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "The Dust of Cassiopeia A",
+      "title": "Webb Reveals New Details in Supernova Remnant",
+      "date": "2026-11-24",
+      "credit": "NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University)",
+      "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
+      "body": [
+        "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A. The composition of its dust provides clues to the structure of Cassiopeia A’s original star."
+      ]
+    },
+    {
+      "id": "lake-pelku",
+      "kind": "image",
+      "topic": "Earth",
+      "headline": "Lake Pelku",
+      "title": "Lake Pelku",
+      "date": "2026-11-19",
+      "credit": "CSA/Joshua Kutryk",
+      "url": "https://www.nasa.gov/image-detail/iss075e0267074/",
+      "body": [
+        "Lake Pelku (near center), on the Chinese side of the snow-capped Himalayas with Nepal on the adjacent side, is pictured from the International Space Station as it orbited above Asia."
+      ]
+    },
+    {
+      "id": "empire-state-building-goes-gold-for-voyager",
+      "kind": "image",
+      "topic": "Voyager 1",
+      "headline": "Gold for Voyager",
+      "title": "Empire State Building Goes Gold for Voyager",
+      "date": "2026-11-18",
+      "credit": "NASA/Bill Ingalls",
+      "url": "https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
+      "body": [
+        "The Empire State Building is seen illuminated in gold to celebrate NASA’s Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City."
+      ]
+    },
+    {
+      "id": "space-selfie",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "Space Selfie",
+      "title": "Space Selfie",
+      "date": "2026-11-17",
+      "credit": "NASA/Anil Menon",
+      "url": "https://www.nasa.gov/image-detail/iss075e0253155/",
+      "body": [
+        "NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”"
+      ]
+    },
+    {
+      "id": "m30s-sparkling-stars",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "M30’s Sparkling Stars",
+      "title": "M30’s Sparkling Stars",
+      "date": "2026-11-06",
+      "credit": "ESA/Hubble & NASA, M. Libralato, G. Piotto, A. Sarajedini",
+      "url": "https://www.nasa.gov/image-detail/hubble-m30-potm2610a/",
+      "body": [
+        "This NASA/ESA Hubble Space Telescope image features the globular star cluster called Messier 30 (M30), also called NGC 7099."
+      ]
+    },
+    {
+      "id": "hubble-reveals-cosmic-mystery",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "A Cosmic Mystery",
+      "title": "Hubble Reveals Cosmic Mystery",
+      "date": "2026-11-04",
+      "credit": "NASA, ESA, Hubble Heritage–ESA/Hubble Collaboration, Alessandra Aloisi (STScI, ESA)",
+      "url": "https://www.nasa.gov/image-detail/full-res-for-display-1-3/",
+      "body": [
+        "This is an image from NASA’s Hubble Space Telescope of NGC 4449, one of the dwarf galaxies in the Galaxies Losing Oxygen via Winds (GLOW) study. Researchers found that dwarf galaxies can hold onto only a small fraction of the oxygen made by their stars."
+      ]
+    },
+    {
+      "id": "astronaut-and-earth",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "Astronaut and Earth",
+      "title": "Astronaut and Earth",
+      "date": "2026-11-03",
+      "credit": "NASA",
+      "url": "https://www.nasa.gov/image-detail/iss075e0253663/",
+      "body": [
+        "CSA (Canadian Space Agency) astronaut and Expedition 75 flight engineer Joshua Kutryk is pictured during a spacewalk with his spacesuit’s helmet visor down to install a new roll-out solar array on the International Space Station’s port side truss structure."
+      ]
+    },
+    {
+      "id": "nasas-james-webb-space-telescope-captures-eerie-cats-head",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "An Eerie Cat’s Head",
+      "title": "NASA’s James Webb Space Telescope Captures Eerie Cat’s Head",
+      "date": "2026-10-30",
+      "credit": "NASA, ESA, CSA, STScI",
+      "url": "https://www.nasa.gov/image-detail/full-res-for-display-6/",
+      "body": [
+        "NASA’s James Webb Space Telescope’s mid-infrared view reveals intricate structures within the Cat’s Head Nebula, traced by the emission from warm dust and carbon-based molecules excited by starlight."
+      ]
+    },
+    {
+      "id": "webb-sees-turbulent-star-nursery",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "A Turbulent Star Nursery",
+      "title": "Webb Sees Turbulent Star Nursery",
+      "date": "2026-10-28",
+      "credit": "ESA/Webb, NASA & CSA, E. Sabbi, M. Zamani (ESA/Webb)",
+      "url": "https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/",
+      "body": [
+        "In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas."
+      ]
+    },
+    {
+      "id": "webb-captures-stellar-jets",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "Webb Captures Stellar Jets",
+      "title": "Webb Captures Stellar Jets",
+      "date": "2026-10-20",
+      "credit": "NASA, ESA, CSA, STScI",
+      "url": "https://www.nasa.gov/image-detail/55572978759-545472774e-o/",
+      "body": [
+        "NASA’s James Webb Space Telescope has revealed many protostars and stars within the glowing gases of NGC 7129. Hot, atomic hydrogen gas is shown here in the golden region, while cooler, molecular hydrogen gas, shocked by embedded protostars, is represented in red."
+      ]
+    },
+    {
+      "id": "nasas-spacex-crs-35-launch-jellyfish",
+      "kind": "image",
+      "topic": "Launch",
+      "headline": "A Launch Jellyfish",
+      "title": "NASA’s SpaceX CRS-35 Launch Jellyfish",
+      "date": "2026-10-14",
+      "credit": "NASA/John Kraus",
+      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crs-35-launch/",
+      "body": [
+        "The exhaust plumes of a SpaceX Falcon 9 rocket carrying the company’s Dragon spacecraft are seen illuminated by sunlight against the predawn sky during the launch of NASA’s SpaceX CRS-35 mission, Tuesday, Oct. 13, 2026, as seen from Cocoa Beach, Florida. The light makes the plumes look like a jellyfish in the sky."
+      ]
+    },
+    {
+      "id": "cosmic-house-of-mirrors",
+      "kind": "image",
+      "topic": "Webb",
+      "headline": "Cosmic House of Mirrors",
+      "title": "Cosmic House of Mirrors",
+      "date": "2026-10-09",
+      "credit": "ESA/Webb, NASA & CSA, L. Furtak, S. Fujimoto",
+      "url": "https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
+      "body": [
+        "This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in incredible detail that have been warped and multiplied like they’ve stepped into a house of mirrors."
+      ]
+    },
+    {
+      "id": "star-trails",
+      "kind": "image",
+      "topic": "Space Station",
+      "headline": "Star Trails",
+      "title": "Star Trails",
+      "date": "2026-09-30",
+      "credit": "NASA/Anil Menon",
+      "url": "https://www.nasa.gov/image-detail/iss075e0144232/",
+      "body": [
+        "This long-duration image shows star trails above Earth and the blue lights of fishing boats and the yellow lights of Indonesian cities stretching below the International Space Station as it orbited 258 miles above the Banda Sea."
+      ]
+    },
+    {
+      "id": "space-station-view-of-earth-at-night",
+      "kind": "image",
+      "topic": "Earth",
+      "headline": "Earth at Night",
+      "title": "Space Station View of Earth at Night",
+      "date": "2026-09-28",
+      "credit": "NASA/Jessica Meir",
+      "url": "https://www.nasa.gov/image-detail/gmt251_08_43_jessica-meir_northern-aurora-cupola-14mm/",
+      "body": [
+        "This nighttime view of the United States, dotted with city lights looking toward New York City (center), was taken at approximately 3:40 a.m. local time from the International Space Station as it orbited 259 miles above Earth."
+      ]
+    },
+    {
+      "id": "hubble-spots-chaotic-secret-in-galaxy",
+      "kind": "image",
+      "topic": "Hubble",
+      "headline": "A Galaxy’s Chaotic Secret",
+      "title": "Hubble Spots Chaotic Secret in Galaxy",
+      "date": "2026-09-25",
+      "credit": "ESA/Hubble & NASA, D. Thilker, the MAUVE-HST Team",
+      "url": "https://www.nasa.gov/image-detail/a-galaxy-spinning-out-of-sync/",
+      "body": [
+        "Though the spiral galaxy in this ESA/Hubble Picture of the Month seems serene, it hides a chaotic secret."
+      ]
+    }
+  ]
+}
