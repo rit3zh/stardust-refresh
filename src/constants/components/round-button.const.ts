@@ -1,0 +1,4 @@
+const ROUND_BUTTON_ICON_SIZE: number = 19;
+const ROUND_BUTTON_SIZE: number = 44;
+
+export { ROUND_BUTTON_ICON_SIZE, ROUND_BUTTON_SIZE };
