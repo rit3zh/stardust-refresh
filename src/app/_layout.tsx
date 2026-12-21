@@ -1,13 +1,12 @@
-import { DarkTheme, Stack, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import type { FC } from 'react';
-import { Appearance } from 'react-native';
-
-import { AnimatedSplashOverlay } from '@/components/animated-splash-overlay';
-import { PALETTE } from '@/constants/palette.const';
+import { AnimatedSplashOverlay } from "@/components/animated-splash-overlay";
+import { PALETTE } from "@/constants/palette.const";
+import { DarkTheme, Stack, ThemeProvider } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
+import type { FC } from "react";
+import { Appearance } from "react-native";
 
 SplashScreen.preventAutoHideAsync();
-if (process.env.EXPO_OS !== 'web') Appearance.setColorScheme('dark');
+if (process.env.EXPO_OS !== "web") Appearance.setColorScheme("dark");
 
 const RootLayout: FC = () => (
   <ThemeProvider value={DarkTheme}>
@@ -15,7 +14,7 @@ const RootLayout: FC = () => (
     <Stack
       screenOptions={{
         headerShown: false,
-        statusBarStyle: 'light',
+        statusBarStyle: "light",
         contentStyle: { backgroundColor: PALETTE.background },
       }}
     />
